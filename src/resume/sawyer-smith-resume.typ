@@ -45,11 +45,11 @@ Birmingham, MI • +1 (248) 550-8616 •
 #section[EDUCATION]
 
 *University of Michigan – School of Information*, Ann Arbor, MI \
-*M.S. in Information (MSI)*, User-Centered Agile Development pathway – Accelerated Master's Degree Program, #emph[begins January 2027]
+*M.S. in Information (MSI)*, User-Centered Agile Development pathway – Accelerated Master's Degree Program, #emph[begins January 2027, expected May 2028]
 
 #v(0.5em)
 *University of Michigan – College of Engineering*, Ann Arbor, MI \
-*B.S.E. Robotics Engineering* – #emph[Expected December 2026] #h(1fr) GPA: 3.34 \
+*B.S.E. Robotics Engineering* – #emph[Expected December 2026] #h(1fr) GPA: 3.44 \
 Relevant Coursework: Mechatronics, Data Structures, Robot Operating Systems, HRI, OOP
 
 // ---------------------------------------------------------------- experience
